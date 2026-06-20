@@ -1,0 +1,3 @@
+./auditoria.sh: línea 12: /opt/bin/diagnostico: No existe el archivo o el directorio
+./auditoria.sh: línea 24: operacion_prohibida: Permiso denegado (stderr)
+Ocurrió un error fatal al intentar escribir los logs en /var/log/syslog.
