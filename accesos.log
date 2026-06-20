@@ -1,0 +1,9 @@
+2026-06-19 08:31:02 [INFO] Conexión establecida desde 192.168.1.45
+2026-06-19 08:31:05 [INFO] Usuario hernan inició sesión correctamente
+2026-06-19 08:33:12 [ERROR] Fallo de autenticación para el usuario root desde 203.0.113.5
+2026-06-19 08:35:40 [INFO] Intento de lectura en /home/hernan/Documentos/Huayra.odt
+2026-06-19 08:40:19 [ERROR] Permiso denegado al intentar modificar /etc/shadow
+2026-06-19 08:42:01 [WARNING] Uso de disco en /var superó el 85%
+2026-06-19 08:45:11 [INFO] Servicio sshd reiniciado correctamente
+2026-06-19 08:50:33 [ERROR] Archivo o directorio inexistente al ejecutar /opt/bin/auditoria.sh
+2026-06-19 08:55:00 [INFO] Copia de seguridad automática programada finalizada
