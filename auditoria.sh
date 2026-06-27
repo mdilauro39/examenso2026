@@ -3,7 +3,8 @@
 
 echo "[INFO] Iniciando el proceso de auditoría del sistema..."
 sleep 0.5
-
+echo "jdfgjdf" >&2
+sleep 0.5
 # Simular una acción exitosa (va a stdout)
 echo "[INFO] Analizando tablas de enrutamiento y puertos activos..."
 
